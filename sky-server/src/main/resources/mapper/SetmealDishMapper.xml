@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.sky.mapper.SetmealDishMapper">
+        <select id="countByDishId" resultType="int">
+                select count(*) from setmeal_dish
+                <where>
+                        <if test="dishIds != null and dishIds.size() > 0">
+                                dish_id in
+                                <foreach collection="dishIds" item="item" open="(" close=")" separator=",">
+                                        #{item}
+                                </foreach>
+                        </if>
+                </where>
+        </select>
+
+        <insert id="insertBatch">
+                INSERT INTO setmeal_dish (dish_id, name, price, setmeal_id, copies) VALUES
+                <foreach collection="setmealDishes" item="sd" separator=",">
+                        (#{sd.dishId}, #{sd.name}, #{sd.price}, #{sd.setmealId}, #{sd.copies})
+                </foreach>
+        </insert>
+</mapper>

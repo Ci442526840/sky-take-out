@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "timestamp": 1797693445022,
+  "projectRoot": "e:\\java\\sky-take-out",
+  "entries": [
+    {
+      "path": "sky-server\\target\\classes\\com\\sky\\config\\RedisConfiguration.class",
+      "mtime": 1797663620292.8967,
+      "size": 3267
+    },
+    {
+      "path": "sky-server\\target\\classes\\com\\sky\\SkyApplication.class",
+      "mtime": 1797667750416.1887,
+      "size": 1212
+    },
+    {
+      "path": "sky-server\\target\\classes\\com\\sky\\config\\WebMvcConfiguration.class",
+      "mtime": 1797693422651.5522,
+      "size": 5616
+    }
+  ]
+}

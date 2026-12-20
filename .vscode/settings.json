@@ -1,0 +1,29 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "mybatis-helper.customXmlDirectories": [
+        "sky-server/src/main/resources/mapper"
+    ],
+    "mybatis-helper.nameMatchingRules": [
+        {
+            "name": "Standard Mapper",
+            "enabled": true,
+            "javaPattern": "*Mapper",
+            "xmlPattern": "${javaName}",
+            "description": "Maps *Mapper.java to *Mapper.xml"
+        }
+    ],
+    "mybatis-helper.sqlInterceptor.listenMode": "auto",
+    "java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.8",
+            "path": "C:\\Users\\admin\\.jdks\\semeru-1.8.0_362"
+        },
+        {
+            "name": "JavaSE-17",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot",
+            "default": true
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: root
+  qiniu:
+    # 建议在环境变量中配置，避免把密钥写进代码库
+    access-key: s3ltSi_MPckAeXSlY_341lkgpBLYcUVF7iai1-bf
+    secret-key: PIjs57ElVP5pY9UVwUq2EZzpFngizLhczSvrbPjh
+    bucket: cccangqiong
+    # 七牛云外链域名；如果该域名未开通 HTTPS，请保留 http
+    domain: http://tq7ye06y0.hd-bkt.clouddn.com
+  redis:
+    host: localhost
+    port: 6379
+  wechat:
+    appid: wxf133ef3206724031
+    secret: 83a43017d094635627f32c371c1df770

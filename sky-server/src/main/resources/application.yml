@@ -46,6 +46,21 @@ sky:
     user-ttl: 86400000
     # 微信小程序设置前端传递过来的令牌名称
     user-token-name: token
+  pay:
+    # true=模拟支付（个人开发者无需商户号），false=真实微信支付
+    mock: true
   wechat:
     appid: ${sky.wechat.appid}
     secret: ${sky.wechat.secret}
+    # 以下仅真实微信支付需要，模拟支付可留空；需要时通过环境变量注入
+    mchid: ${SKY_WECHAT_MCHID:}
+    mchSerialNo: ${SKY_WECHAT_MCH_SERIAL_NO:}
+    privateKeyFilePath: ${SKY_WECHAT_PRIVATE_KEY_PATH:}
+    apiV3Key: ${SKY_WECHAT_API_V3_KEY:}
+    weChatPayCertFilePath: ${SKY_WECHAT_CERT_PATH:}
+    notifyUrl: ${SKY_WECHAT_NOTIFY_URL:}
+    refundNotifyUrl: ${SKY_WECHAT_REFUND_NOTIFY_URL:}
+  shop:
+    address: 辽宁省沈阳市沈河区热闹路66号14-1
+  baidu:
+    ak: jT92oc1MeLNlsrWSFEWTDY61ocOzD0wW

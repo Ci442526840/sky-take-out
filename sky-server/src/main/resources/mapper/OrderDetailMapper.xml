@@ -11,4 +11,10 @@
             (#{item.name},#{item.image},#{item.orderId},#{item.dishId},#{item.setmealId},#{item.dishFlavor},#{item.number},#{item.amount})
         </foreach>
     </insert>
+    <!-- getByOrderId -->
+    <select id="getByOrderId" resultType="com.sky.entity.OrderDetail">
+        SELECT *
+        FROM order_detail
+        WHERE order_id = #{orderId}
+    </select>
 </mapper>

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "timestamp": 1797693445022,
+  "timestamp": 1797906077287,
   "projectRoot": "e:\\java\\sky-take-out",
   "entries": [
     {
@@ -17,6 +17,11 @@
       "path": "sky-server\\target\\classes\\com\\sky\\config\\WebMvcConfiguration.class",
       "mtime": 1797693422651.5522,
       "size": 5616
+    },
+    {
+      "path": "sky-server\\target\\classes\\com\\sky\\config\\WebSocketConfiguration.class",
+      "mtime": 1797842109647.6292,
+      "size": 723
     }
   ]
 }

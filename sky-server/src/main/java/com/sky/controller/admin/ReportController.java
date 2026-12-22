@@ -1,6 +1,9 @@
 package com.sky.controller.admin;
 
+import java.io.IOException;
 import java.time.LocalDate;
+
+import javax.servlet.http.HttpServletResponse;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.format.annotation.DateTimeFormat;
@@ -76,5 +79,14 @@ public class ReportController {
             @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate end) {
         SalesTop10ReportVO salesTop10ReportVO = reportService.getTop10(begin, end);
         return Result.success(salesTop10ReportVO);
+    }
+
+    /**
+     * 导出Excel报表
+     */
+    @GetMapping("/export")
+    @ApiOperation("导出Excel报表")
+    public void export(HttpServletResponse response) throws IOException {
+        reportService.export(response);
     }
 }
